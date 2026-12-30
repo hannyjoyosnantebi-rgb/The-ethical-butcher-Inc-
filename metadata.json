@@ -1,0 +1,6 @@
+{
+  "name": "Script App",
+  "description": "Android WebView wrapper for running your Google Apps Script web app directly on your device with fullscreen browsing, file uploads, downloads, and offline recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

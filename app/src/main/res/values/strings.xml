@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Script App</string>
+    <string name="app_subtitle">Google Apps Script</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_open_browser">Open in browser</string>
+    <string name="cd_settings">App settings</string>
+    <string name="cd_home">Go to home URL</string>
+    <string name="cd_show_toolbar">Show toolbar</string>
+    <string name="cd_dismiss">Dismiss</string>
+    <string name="cd_copy_url">Copy URL</string>
+    <string name="cd_reset_url">Reset to default URL</string>
+
+    <!-- Loading & Error states -->
+    <string name="loading_title">Opening your web app</string>
+    <string name="loading_subtitle">Connecting to Google Apps Script…</string>
+    <string name="error_offline_title">No internet connection</string>
+    <string name="error_offline_body">Check your Wi-Fi or mobile data connection, then tap retry to reload your web app.</string>
+    <string name="error_load_title">Could not load web app</string>
+    <string name="error_load_body">The page failed to load. Please retry or open it in your device browser.</string>
+    <string name="error_ssl_title">Connection is not secure</string>
+    <string name="error_ssl_body">A certificate problem stopped this page from loading securely. You can retry or inspect it in your browser.</string>
+    <string name="error_renderer_title">Web engine restarted</string>
+    <string name="error_renderer_body">The embedded browser process stopped unexpectedly. Tap Retry to reload cleanly, or open the app in your device browser.</string>
+    <string name="msg_webview_recovered">Web view restarted after a renderer interruption</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_save_reload">Save &amp; Reload</string>
+    <string name="action_reset">Reset Default</string>
+    <string name="action_clear_cache">Clear Cache &amp; Cookies</string>
+    <string name="action_copy_url">Copy URL</string>
+    <string name="action_close">Close</string>
+
+    <!-- Google Sign-in notice -->
+    <string name="auth_banner_title">Google sign-in detected</string>
+    <string name="auth_banner_body">Google blocks sign-in inside embedded WebViews. Open in your browser, or set the script deployment to \"Anyone\".</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Web App Configuration</string>
+    <string name="settings_subtitle">Configure URL, display mode, and session data</string>
+    <string name="settings_url_label">Google Apps Script URL</string>
+    <string name="settings_url_placeholder">https://script.google.com/macros/s/…/exec</string>
+    <string name="settings_url_invalid">Enter a valid https:// or http:// URL.</string>
+    <string name="settings_url_https_only">Only secure https:// URLs are permitted.</string>
+    <string name="settings_section_display">Display &amp; Controls</string>
+    <string name="settings_show_toolbar">Show navigation bar</string>
+    <string name="settings_show_toolbar_desc">Turn off for fullscreen mode with a floating menu button</string>
+    <string name="settings_desktop_mode">Desktop site mode</string>
+    <string name="settings_desktop_mode_desc">Request the desktop layout if tables look cramped</string>
+    <string name="settings_zoom_enabled">Pinch to zoom</string>
+    <string name="settings_zoom_enabled_desc">Allow manual zooming on charts and sheets</string>
+    <string name="settings_section_actions">Actions</string>
+    <string name="settings_tip_title">Apps Script Access Tip</string>
+    <string name="settings_tip_body">For direct loading without login errors, deploy your script with Execute as: Me and Who has access: Anyone.</string>
+    <string name="settings_apk_title">Install as APK</string>
+    <string name="settings_apk_body">Export or build the APK from the AI Studio settings menu to install directly on your Android device.</string>
+
+    <!-- Snackbars / Toasts -->
+    <string name="msg_url_saved">URL saved. Reloading…</string>
+    <string name="msg_url_reset">Restored default Apps Script URL</string>
+    <string name="msg_url_copied">URL copied to clipboard</string>
+    <string name="msg_cache_cleared">Cache and cookies cleared</string>
+    <string name="msg_download_started">Downloading %1$s…</string>
+    <string name="msg_download_failed">Could not start download</string>
+    <string name="msg_no_browser">No browser app found to open this link</string>
+    <string name="msg_file_picker_failed">Could not open file chooser</string>
+    <string name="chooser_select_file">Select file</string>
+    <string name="download_default_filename">download</string>
+</resources>
